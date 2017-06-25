@@ -1,1 +1,1 @@
-[Player/Stage manual](player-stage/docs)
+[Player/Stage manual](https://github.com/lsa-pucrs/donnie-assistive-robot-sw/wiki/player-stage/docs/index.md)
