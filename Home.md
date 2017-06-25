@@ -48,8 +48,8 @@ Other versions of this manual are available at
 
 
 # TABLE OF CONTENTS
-1. [Introduction](player-stage/docs/INTRO.md)
-2. [The Basics](BASICS.md)
+1. [Introduction](player-stage/docs/INTRO)
+2. [The Basics](BASICS)
 3. [Building a World](WORLDFILES.md)
 4. [Writing a Configuration (.cfg) File](CFGFILES.md)
 5. [Getting Your Simulation to Run Your Code](CONTROLLERS.md)
