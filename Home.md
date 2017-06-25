@@ -1,5 +1,5 @@
 Welcome to the donnie-assistive-robot-sw wiki!
-
+[Basics](BASICS)
 
 # How to Use Player/Stage
 
