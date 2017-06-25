@@ -1,0 +1,3 @@
+[submodule "player-stage"]
+	path = player-stage
+	url = https://github.com/lsa-pucrs/Player-Stage-Manual
