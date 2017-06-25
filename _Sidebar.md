@@ -1,1 +1,1 @@
-[Player/Stage manual](player-stage)
+[Player/Stage manual](player-stage/docs)
