@@ -3,6 +3,8 @@ Welcome to the donnie-assistive-robot-sw wiki!
 
 [Basics](docs/wiki/BASICS)
 
+[Basics](player-stage/docs/BASICS)
+
 # How to Use Player/Stage
 
 5th Edition
