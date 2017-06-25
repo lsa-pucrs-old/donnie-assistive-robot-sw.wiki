@@ -1,7 +1,7 @@
 Welcome to the donnie-assistive-robot-sw wiki!
 [Basics](BASICS)
 
-[Basics](docs/wiki/BASICS)
+[Basics](../docs/wiki/BASICS)
 
 [Basics](player-stage/docs/BASICS)
 
