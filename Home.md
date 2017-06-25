@@ -1,6 +1,8 @@
 Welcome to the donnie-assistive-robot-sw wiki!
 [Basics](BASICS)
 
+[Basics](lsa-pucrs/donnie-assistive-robot-sw/docs/wiki/BASICS)
+
 # How to Use Player/Stage
 
 5th Edition
