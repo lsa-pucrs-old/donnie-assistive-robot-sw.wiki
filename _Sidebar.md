@@ -1,0 +1,1 @@
+[Player/Stage manual](player-stage)
